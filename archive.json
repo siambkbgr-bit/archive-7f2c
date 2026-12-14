@@ -314,13 +314,15 @@
       "id": "ch1-gallery",
       "title": "The Road That Remembered",
       "chapter": "arc1-ch1",
-      "description": "The missing road, the crossing into Bellwick, the rescue beneath the hill and the discovery of an empty pedestal. Artwork has not yet been attached."
+      "description": "Aevren, Sorel and Mote investigate the immense bell beneath Bellwick.",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/chapter-01.jpg"
     },
     {
       "id": "ch2-gallery",
       "title": "The Weight of a Mile",
       "chapter": "arc1-ch2",
-      "description": "The Milekeeper’s cottage, the distorted quarry, Ordan’s rescue and the discovery of the eighth milestone. Artwork has not yet been attached."
+      "description": "The eighth milestone and the wooden case at the end of the abandoned road.",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/chapter-02.jpg"
     }
   ]
 }
