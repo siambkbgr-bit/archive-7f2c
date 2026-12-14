@@ -27,7 +27,8 @@
       "subtitle": "Time Warrior",
       "icon": "⌛",
       "description": "A composed, observant elven traveler with silver-white hair, amber eyes, a burgundy cloak and transforming golden-and-dark-blue armor. He records the names of people he meets. At noon, he shields Elin from falling stone.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/aevren.jpg"
     },
     {
       "id": "sorel",
@@ -36,7 +37,8 @@
       "subtitle": "Space Warrior",
       "icon": "✧",
       "description": "An adventurous elven cartographer with dark braided hair, green eyes, a forest-green cloak and armor that changes with altitude. He delights in food, cultures and unplanned detours.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/sorel.jpg"
     },
     {
       "id": "mote",
@@ -45,7 +47,8 @@
       "subtitle": "Speaking familiar",
       "icon": "♧",
       "description": "A witty shapeshifting companion. In Chapter 1 he appears as a rat, scouts confined spaces, helps the rescue and argues that he is luggage.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/mote.jpg"
     },
     {
       "id": "elin",
@@ -54,7 +57,8 @@
       "subtitle": "Bellwick resident",
       "icon": "✦",
       "description": "An eleven-year-old girl rescued from the collapsed tunnel. Her mother asks the travelers for help.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/elin.jpg"
     },
     {
       "id": "brothers",
@@ -63,7 +67,8 @@
       "subtitle": "Bellwick residents",
       "icon": "✦",
       "description": "Two brothers who accompany Elin in search of festival flowers and try to free her from a fallen beam.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/brothers.jpg"
     },
     {
       "id": "garran",
@@ -72,7 +77,8 @@
       "subtitle": "Village volunteer",
       "icon": "✦",
       "description": "A young man sent by the village council with a lantern and wooden spear. He assists in the rescue.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/garran.jpg"
     },
     {
       "id": "keeper",
@@ -81,7 +87,8 @@
       "subtitle": "Bellwick resident",
       "icon": "✦",
       "description": "An elderly woman who collects bridge tolls, offers provisions for the road, and possesses an engraved bronze pendant.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/keeper.jpg"
     },
     {
       "id": "merchant",
@@ -90,7 +97,8 @@
       "subtitle": "Unidentified traveler",
       "icon": "?",
       "description": "A tall, gloved traveler in dark clothing who paid with unfamiliar silver and departed east before the festival. His identity and intentions remain unknown.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/merchant.jpg"
     },
     {
       "id": "bellwick",
@@ -99,7 +107,8 @@
       "subtitle": "Hillside village",
       "icon": "⌂",
       "description": "A settlement of terraced hills, market stalls and bells. A timber-and-rope bridge crosses its gorge. Its annual Returning Festival celebrates the founders’ homecoming.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/bellwick.jpg"
     },
     {
       "id": "gate",
@@ -108,7 +117,8 @@
       "subtitle": "Ancient entrance",
       "icon": "▧",
       "description": "An ivy-covered stone arch leading to abandoned tunnels. Four weathered angular characters mark the entrance, and the final character was altered long ago.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/gate.jpg"
     },
     {
       "id": "chamber",
@@ -117,7 +127,8 @@
       "subtitle": "Underground ruin",
       "icon": "◇",
       "description": "A chamber beneath the bell cavern. A polished black circular platform surrounds an empty pedestal; footprints lead through an eastbound passage.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/chamber.jpg"
     },
     {
       "id": "timearmor",
@@ -126,7 +137,8 @@
       "subtitle": "Aevren’s configuration",
       "icon": "☀",
       "description": "Aevren’s armor changes continuously with local solar time. At noon its overlapping plates reach maximum defense; afterward they gradually lighten.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/timearmor.jpg"
     },
     {
       "id": "spacearmor",
@@ -135,7 +147,8 @@
       "subtitle": "Sorel’s configuration",
       "icon": "△",
       "description": "Sorel’s armor rearranges itself as his elevation changes. Its contour-like metallic ridges and plates shift while crossing the gorge.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/spacearmor.jpg"
     },
     {
       "id": "rat",
@@ -144,7 +157,8 @@
       "subtitle": "Mote’s configuration",
       "icon": "♧",
       "description": "Mote’s current animal form is small enough to navigate the rubble and locate an anchor for the rescue. His elemental affinity has not been revealed.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/mote.jpg"
     },
     {
       "id": "bell",
@@ -153,7 +167,8 @@
       "subtitle": "Unexplained object",
       "icon": "♢",
       "description": "A huge carved metal bell suspended from a stone frame. It has no rope, mechanism or clapper. It rings for the first time in forty-three years, according to villagers.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/bell.jpg"
     },
     {
       "id": "pedestal",
@@ -162,7 +177,8 @@
       "subtitle": "Unexplained object",
       "icon": "◇",
       "description": "A pedestal within the hidden chamber. Warm to the touch and surrounded by disturbed dust, it suggests a recent visitor. Its former contents are unknown.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/chamber.jpg"
     },
     {
       "id": "pendant",
@@ -171,7 +187,8 @@
       "subtitle": "Bridgekeeper’s possession",
       "icon": "◈",
       "description": "Four angular characters match those on the Founders’ Gate. A fifth is engraved on the reverse. Its meaning remains unknown.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/pendant.jpg"
     },
     {
       "id": "festival",
@@ -180,7 +197,8 @@
       "subtitle": "Bellwick tradition",
       "icon": "♫",
       "description": "A celebration of the founders’ homecoming, marked by bells, music, pastries and painted flowers. The origin of their return has not been established.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/bellwick.jpg"
     },
     {
       "id": "notebook",
@@ -189,7 +207,8 @@
       "subtitle": "Personal item",
       "icon": "▤",
       "description": "A small notebook in which Aevren records names. After the rescue he marks the three children as returned safely.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/notebook.jpg"
     },
     {
       "id": "mystery-bell",
@@ -198,7 +217,8 @@
       "subtitle": "Unresolved",
       "icon": "?",
       "description": "How can the underground bell ring without a clapper? Why did it ring after forty-three years of silence?",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/bell.jpg"
     },
     {
       "id": "mystery-gate",
@@ -207,7 +227,8 @@
       "subtitle": "Unresolved",
       "icon": "?",
       "description": "Why was the final character changed? Is the villagers’ translation accurate?",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/gate.jpg"
     },
     {
       "id": "mystery-merchant",
@@ -216,7 +237,8 @@
       "subtitle": "Unresolved",
       "icon": "?",
       "description": "Who visited the chamber, what occupied the pedestal, and is the merchant connected?",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/merchant.jpg"
     },
     {
       "id": "mystery-keeper",
@@ -225,7 +247,8 @@
       "subtitle": "Unresolved",
       "icon": "?",
       "description": "What does the bridgekeeper know, and what does the additional symbol on her pendant mean?",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/pendant.jpg"
     },
     {
       "id": "nessa",
@@ -234,7 +257,8 @@
       "subtitle": "Milekeeper",
       "icon": "🗺",
       "description": "A young roadkeeper who records travelers and maintains the accuracy of local road markers. She possesses historical maps inherited from her family.",
-      "chapter": "arc1-ch2"
+      "chapter": "arc1-ch2",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/nessa.jpg"
     },
     {
       "id": "ordan",
@@ -243,7 +267,8 @@
       "subtitle": "Potter",
       "icon": "🏺",
       "description": "A local craftsman rescued alongside his mule after becoming stranded within the quarry’s distorted terrain.",
-      "chapter": "arc1-ch2"
+      "chapter": "arc1-ch2",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/ordan.jpg"
     },
     {
       "id": "milekeepers",
@@ -252,7 +277,8 @@
       "subtitle": "Organization",
       "icon": "🪧",
       "description": "An association maintaining forest roads through travelers’ reports, wooden journey records and regularly corrected maps.",
-      "chapter": "arc1-ch2"
+      "chapter": "arc1-ch2",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/milekeepers.jpg"
     },
     {
       "id": "quarry",
@@ -261,7 +287,8 @@
       "subtitle": "East of Bellwick",
       "icon": "⛰",
       "description": "An excavation abandoned sixty years ago. Distances within some portions of its floor behave inconsistently.",
-      "chapter": "arc1-ch2"
+      "chapter": "arc1-ch2",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/quarry.jpg"
     },
     {
       "id": "eighth-milestone",
@@ -270,7 +297,8 @@
       "subtitle": "Missing landmark",
       "icon": "Ⅷ",
       "description": "A missing milestone discovered along an abandoned road. Unlike its surroundings, it shows no visible weathering.",
-      "chapter": "arc1-ch2"
+      "chapter": "arc1-ch2",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/eighth-milestone.jpg"
     },
     {
       "id": "silver-coin",
@@ -279,7 +307,8 @@
       "subtitle": "Unidentified currency",
       "icon": "◉",
       "description": "Bears a folded-wing bird and a divided circle. Its origin and value remain unknown. Currently held by Nessa.",
-      "chapter": "arc1-ch2"
+      "chapter": "arc1-ch2",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/silver-coin.jpg"
     },
     {
       "id": "wooden-case",
@@ -288,7 +317,8 @@
       "subtitle": "Unidentified message",
       "icon": "✉",
       "description": "Found beside the eighth milestone, containing cloth embroidered with the words ‘You are following the wrong traveler.’",
-      "chapter": "arc1-ch2"
+      "chapter": "arc1-ch2",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/wooden-case.jpg"
     },
     {
       "id": "mystery-mile",
@@ -297,7 +327,8 @@
       "subtitle": "Unexplained geography",
       "icon": "?",
       "description": "An older map records eight milestones where the modern route records seven. Landmarks align, but the road has lost a mile; measurements in the quarry vary by direction.",
-      "chapter": "arc1-ch2"
+      "chapter": "arc1-ch2",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/mystery-mile.jpg"
     },
     {
       "id": "mystery-wrong-traveler",
@@ -306,7 +337,8 @@
       "subtitle": "Unknown sender",
       "icon": "?",
       "description": "A stitched message warns the trio that they are following the wrong traveler. Who left it and whom it refers to remain unknown.",
-      "chapter": "arc1-ch2"
+      "chapter": "arc1-ch2",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/wooden-case.jpg"
     }
   ],
   "gallery": [
