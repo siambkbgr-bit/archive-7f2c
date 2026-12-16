@@ -436,7 +436,8 @@
       "subtitle": "Mill settlement",
       "icon": "⌂",
       "description": "A farming settlement east of the quarry, beside a stream. Its mill grinds grain for local farms in exchange for a share. Mara and Hal Venn operate its watermill; the customary grinding share is one measure in sixteen, subject to council adjustment. The users share repair duties.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/ashford.jpg"
     },
     {
       "id": "gray-traveler",
@@ -445,7 +446,8 @@
       "subtitle": "Unidentified woman",
       "icon": "?",
       "description": "A woman with a walking stick and a scar across her right eyebrow who asked Tavia about a man carrying a case. In Ashford she identifies herself as Ilyra Fen, sister of the marsh guide Corin, and seeks the merchant because her brother returned unusually early from a commission.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/gray-traveler.jpg"
     },
     {
       "id": "milekeeper-signals",
@@ -512,7 +514,8 @@
       "subtitle": "Ashford millkeeper",
       "icon": "👤",
       "description": "Receives sealed dispatches and manages the mill's accounts and lodging. She protects her guests' privacy and organizes the farmers during a machinery failure.",
-      "chapter": "arc1-ch4"
+      "chapter": "arc1-ch4",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/mara-venn.jpg"
     },
     {
       "id": "hal-venn",
@@ -521,7 +524,8 @@
       "subtitle": "Ashford miller",
       "icon": "👤",
       "description": "Maintains the waterwheel and replaceable wooden gear teeth. Repairs a split tooth with Sorel's assistance.",
-      "chapter": "arc1-ch4"
+      "chapter": "arc1-ch4",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/hal-venn.jpg"
     },
     {
       "id": "corin-fen",
@@ -530,7 +534,8 @@
       "subtitle": "Marsh guide",
       "icon": "👤",
       "description": "Ilyra's brother, a guide who returned unexpectedly early from a commission to the old causeway. His sister found him trying to burn his boots. He later takes a boat toward the causeway.",
-      "chapter": "arc1-ch4"
+      "chapter": "arc1-ch4",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/corin-fen.jpg"
     },
     {
       "id": "eastern-marsh",
@@ -539,7 +544,8 @@
       "subtitle": "Beyond Ashford's eastern ridge",
       "icon": "🌿",
       "description": "Wetlands with reed cutters, basket makers and guides living in scattered houses. Seasonal water levels change the usable paths; an abandoned stone causeway crosses the marsh.",
-      "chapter": "arc1-ch4"
+      "chapter": "arc1-ch4",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/eastern-marsh.jpg"
     },
     {
       "id": "dispatch-tally",
@@ -548,7 +554,8 @@
       "subtitle": "Milekeeper delivery record",
       "icon": "✉",
       "description": "A wooden tally split into two halves with matching cuts, one retained at the watchpost and one accompanying sealed letters.",
-      "chapter": "arc1-ch4"
+      "chapter": "arc1-ch4",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/dispatch-tally.jpg"
     }
   ],
   "gallery": [
@@ -577,7 +584,8 @@
       "id": "ch4-gallery",
       "title": "The Measure of Water",
       "description": "Sorel redirects water at Ashford's mill while Aevren and a local boy free the obstructed sluice.",
-      "chapter": "arc1-ch4"
+      "chapter": "arc1-ch4",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/chapter-04.jpg"
     }
   ]
 }
