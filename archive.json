@@ -408,7 +408,8 @@
       "subtitle": "Council courier",
       "icon": "✉",
       "description": "A courier rescued after being directed onto the abandoned quarry road by a gloved stranger. Her mare and sealed dispatches are recovered.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/tavia.jpg"
     },
     {
       "id": "eastern-watchpost",
@@ -453,7 +454,8 @@
       "subtitle": "Time Warrior · Monthly battleaxe",
       "icon": "⚔",
       "description": "Aevren's crescent-edged battleaxe, named after the constellation governing its form. Its deep-blue blade shimmers with starlight, with golden lines tracing Aries. Each month brings a different constellation-named weapon.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/aevren-battleaxe.jpg"
     },
     {
       "id": "aevren-light",
@@ -462,7 +464,8 @@
       "subtitle": "Time Warrior element",
       "icon": "☀",
       "description": "Aevren's affinity on the first day of the week is Light. His element changes with the day of the week. In Chapter 3 he releases a glare from his axe to interrupt an archer's aim.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/aevren-light.jpg"
     },
     {
       "id": "sorel-spear",
@@ -471,7 +474,8 @@
       "subtitle": "Space Warrior weapon",
       "icon": "⚔",
       "description": "Sorel's long, leaf-bladed spear is the weapon of his present longitudinal sector. His weapon changes when he enters another sector. He uses its reach and shaft to control the roadside fight.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/sorel-spear.jpg"
     },
     {
       "id": "sorel-water",
@@ -480,7 +484,8 @@
       "subtitle": "Space Warrior element",
       "icon": "≈",
       "description": "Sorel's present latitude band grants Water affinity. His element changes between latitude bands. In Chapter 3 he draws water from a nearby stream and sweeps it toward an attacker.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/sorel-water.jpg"
     },
     {
       "id": "broken-bridge-badge",
@@ -511,7 +516,8 @@
       "id": "ch3-gallery",
       "title": "A Road for the Living",
       "description": "Aevren and Sorel defend the injured courier Tavia against roadside robbers on a stream bank, manifesting their weapons and elemental abilities.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/chapter-03.jpg"
     }
   ]
 }
