@@ -573,7 +573,8 @@
       "subtitle": "A marsh guide’s home",
       "icon": "⌂",
       "description": "A family of marsh guides and basket makers living upon a raised mound in the eastern marsh. Their home displays wooden returning birds representing absent family members.",
-      "chapter": "arc1-ch5"
+      "chapter": "arc1-ch5",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/fen-household.jpg"
     },
     {
       "id": "anwen-fen",
@@ -582,7 +583,8 @@
       "subtitle": "Reed weaver and mother",
       "icon": "👤",
       "description": "Corin's wife and mother of their two daughters. An experienced reed weaver who maintains the household during her husband's journeys.",
-      "chapter": "arc1-ch5"
+      "chapter": "arc1-ch5",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/anwen-fen.jpg"
     },
     {
       "id": "othmar",
@@ -591,7 +593,8 @@
       "subtitle": "Marsh boat owner",
       "icon": "👤",
       "description": "An elderly marsh resident who rents out a flat-bottomed reed transport boat and makes wicker fish traps.",
-      "chapter": "arc1-ch5"
+      "chapter": "arc1-ch5",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/othmar.jpg"
     },
     {
       "id": "returning-birds",
@@ -600,7 +603,8 @@
       "subtitle": "Household tradition",
       "icon": "◇",
       "description": "Wooden birds turned toward the wall when a household member departs and toward the room upon their safe return.",
-      "chapter": "arc1-ch5"
+      "chapter": "arc1-ch5",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/returning-birds.jpg"
     },
     {
       "id": "old-causeway",
@@ -609,7 +613,8 @@
       "subtitle": "Abandoned royal crossing",
       "icon": "◇",
       "description": "A deteriorating royal crossing built with drainage channels beneath its paving. Its northern branch exhibits an unexplained discrepancy.",
-      "chapter": "arc1-ch5"
+      "chapter": "arc1-ch5",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/old-causeway.jpg"
     },
     {
       "id": "clay-fragment",
@@ -618,7 +623,8 @@
       "subtitle": "Unidentified object",
       "icon": "◇",
       "description": "A small fired-clay object bearing intersecting lines, recovered near the submerged causeway. Its purpose is unknown.",
-      "chapter": "arc1-ch5"
+      "chapter": "arc1-ch5",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/clay-fragment.jpg"
     },
     {
       "id": "seven-hearths",
@@ -627,7 +633,8 @@
       "subtitle": "Former caravan station",
       "icon": "◇",
       "description": "A former caravan station south of the eastern marsh, still partially inhabited. The next destination in the pursuit.",
-      "chapter": "arc1-ch5"
+      "chapter": "arc1-ch5",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/seven-hearths.jpg"
     }
   ],
   "gallery": [
@@ -663,7 +670,8 @@
       "id": "ch5-gallery",
       "title": "The Road Beneath the Reeds",
       "description": "Aevren and Mote watch the younger Fen daughter turn her father’s wooden returning bird toward the room after he comes home safely.",
-      "chapter": "arc1-ch5"
+      "chapter": "arc1-ch5",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/chapter-05.jpg"
     }
   ]
 }
