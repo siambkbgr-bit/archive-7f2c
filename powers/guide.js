@@ -1,0 +1,88 @@
+const entries={"timearmor":{"id":"timearmor","category":"Powers & Forms","title":"Noon Armor","subtitle":"Aevren’s configuration","icon":"☀","description":"Aevren's armor responds continuously to the domain of time. Local noon brings maximum protection and midnight the lightest, fastest configuration.","chapter":"arc1-ch1","image":"timearmor.jpg"},"spacearmor":{"id":"spacearmor","category":"Powers & Forms","title":"Altitude Armor","subtitle":"Sorel’s configuration","icon":"△","description":"Sorel's armor responds to the domain of space, changing continuously with elevation: higher elevations bring lighter armor, lower elevations heavier protection.","chapter":"arc1-ch1","image":"spacearmor.jpg"},"aevren-battleaxe":{"id":"aevren-battleaxe","category":"Powers & Forms","title":"Aries","subtitle":"Time Warrior · Monthly battleaxe","icon":"⚔","description":"Aevren's crescent-edged battleaxe, named after the constellation governing its form. Its deep-blue blade shimmers with starlight, with golden lines tracing Aries. Each month brings a different constellation-named weapon.","chapter":"arc1-ch3","image":"aevren-battleaxe.webp"},"aevren-light":{"id":"aevren-light","category":"Powers & Forms","title":"Light Affinity","subtitle":"Time Warrior element","icon":"☀","description":"Aevren's affinity on the first day of the week is Light. His element changes with the day of the week. In Chapter 3 he releases a glare from his axe to interrupt an archer's aim.","chapter":"arc1-ch3","image":"aevren-light.jpg"},"sorel-spear":{"id":"sorel-spear","category":"Powers & Forms","title":"Spear Configuration","subtitle":"Space Warrior weapon","icon":"⚔","description":"Sorel's long, leaf-bladed spear is the weapon of his present longitudinal sector. His weapon changes when he enters another sector. He uses its reach and shaft to control the roadside fight.","chapter":"arc1-ch3","image":"sorel-spear.jpg"},"sorel-water":{"id":"sorel-water","category":"Powers & Forms","title":"Water Affinity","subtitle":"Space Warrior element","icon":"≈","description":"Sorel's present latitude band grants Water affinity. His element changes between latitude bands. In Chapter 3 he draws water from a nearby stream and sweeps it toward an attacker.","chapter":"arc1-ch3","image":"sorel-water.jpg"}}
+function entry(id){
+const e=entries[id],ch=e.chapter.split('ch')[1]
+set('chapter','Encyclopedia · '+e.category);$('art').src=e.image;$('art').alt=e.title
+set('scene',e.title);set('story',e.description);set('read','First appearance · Chapter '+ch+' ↗');$('read').href='../#read/'+e.chapter;$('detail').showModal()
+}
+function point(n,total,radius=39){let a=n/total*Math.PI*2;return [50+radius*Math.sin(a),50-radius*Math.cos(a)]}
+function place(n,total,radius){let [x,y]=point(n,total,radius);return 'left:'+x+'%;top:'+y+'%'}
+function slot(id,n,total,label){
+return '<button class="gem" style="'+place(n,total)+'" onclick="entry(\''+id+'\')" aria-label="'+label+'" title="'+label+'"><img src="'+entries[id].image+'" alt=""></button>'
+}
+function wheel(type,title,count,id,caption){
+const clock=count===24
+let dots=''
+for(let n=0;n<count;n++){
+if(!n)dots+=slot(id,n,count,clock?'Noon'+' · Armor entry':entries[id].title)
+else dots+='<i class="'+(clock?'tick':'empty')+'" style="'+place(n,count)+'" aria-hidden=true></i>'
+}
+return '<div class="cycle"><small>'+type+'</small><h3>'+title+'</h3><div class="wheel">'+
+(clock?'<div id="hand"></div>':'')+dots+'<div class="core">'+(clock?'<strong id="dial"></strong><span>Local time</span>':'<strong>'+ (count===7?'Light':'Aries')+'</strong><span>'+(count===7?'Day 1':'Battleaxe')+'</span>')+'</div></div><p>'+caption+'</p></div>'
+}
+$('wheels').innerHTML=wheel('Daily · 24 hours','Armor',24,'timearmor','Noon above, midnight below. Turn the dial to explore the hours.')+wheel('Weekly · 7 days','Affinity',7,'aevren-light','Light is known for the first day. Six days remain unrevealed.')+wheel('Annual · 12 Constellations','Weapon',12,'aevren-battleaxe','Aries is the only monthly weapon revealed so far.')
+const daily=document.querySelector('.cycle')
+$('dialMount').append(daily.querySelector('.wheel'))
+daily.remove()
+const control=$('dial').parentElement
+control.tabIndex=0
+control.setAttribute('role','slider')
+control.setAttribute('aria-label','Local solar time')
+control.setAttribute('aria-valuemin',0)
+control.setAttribute('aria-valuemax',1440)
+control.onkeydown=e=>{
+ const v=+r.value, times={ArrowUp:v+5,ArrowRight:v+5,ArrowLeft:v-5,ArrowDown:v-5,PageUp:v+60,PageDown:v-60,Home:0,End:1440}
+ if(!Object.hasOwn(times,e.key))return
+ e.preventDefault()
+ r.value=(times[e.key]+1440)%1440
+ update()
+}
+for(let k=0;k<5;k++){
+ let circle=document.createElement('div'),radius=44-k*8.25
+ circle.className='orbit';circle.style.inset=(50-radius)+'%';circle.style.setProperty('--dot',(k===4?14:Math.min(12,200/radius))+'%')
+ for(let j=0;j<12;j++)if(k||j)circle.innerHTML+='<i aria-hidden="true" style="'+place(j,12,50)+'"></i>'
+ $('rings').append(circle)
+}
+$('rings').insertAdjacentHTML('beforeend','<button class="gem" aria-label="Year 1 · Rat Form" onclick="entry(&quot;rat&quot;)"><img src="mote.jpg" alt=""></button><div class="year">Year 1</div>')
+let w=$('dialMount').querySelector('.wheel')
+function turn(e){
+let b=w.getBoundingClientRect(),x=e.clientX-b.x-b.width/2,y=e.clientY-b.y-b.height/2
+if(Math.hypot(x,y)<10)return
+r.value=(720+Math.round(Math.atan2(x,-y)*144/Math.PI)*5+1440)%1440;update()
+}
+w.onpointerdown=e=>{if(e.target.closest('button'))return;w.setPointerCapture(e.pointerId);turn(e)}
+w.onpointermove=e=>{if(w.hasPointerCapture(e.pointerId))turn(e)}
+function fmt(n,axis){return Math.abs(n)+'°'+(n===0?'':axis===0?n>0?'E':'W':n>0?'N':'S')}
+let grid=''
+for(let i=-5;i<=5;i++){
+let x=360+60*i
+grid+='<path d="M'+x+' 0V360"/><text x="'+x+'" y="18">'+fmt(i*30,0)+'</text>'
+}
+for(let j=-2;j<=2;j++){
+let y=180-60*j
+grid+='<path d="M0 '+y+'H720"/><text x="25" y="'+(y-6)+'">'+fmt(j*30,1)+'</text>'
+}
+$('lines').innerHTML=grid
+const weapons={7:'sorel-spear'}, affinities={2:'sorel-water'}
+function setAxis(axis,v){$(axis).value=v;coord()}
+function resetCell(){$('longitude').value=45;$('latitude').value=15;coord()}
+function cellInfo(col,row){
+ const pair=[weapons[col],affinities[row]]
+ $('selected').setAttribute('x',col*60);$('selected').setAttribute('y',row*60)
+ $('pair').innerHTML=pair.map((key,i)=>{
+ if(!key)return '<div class="unknown"><small>'+(i?'Latitude · Affinity':'Longitude · Weapon')+'</small><h3>Unrevealed</h3><p>'+(i?'Select a latitude in blue to see Water.':'Select a longitude in gold to see the spear.')+'</p></div>'
+ const e=entries[key],ch=e.chapter.split('ch')[1]
+ return '<div><img src="'+e.image+'" alt=""><small>'+(i?'Latitude · Affinity':'Longitude · Weapon')+'</small><h3>'+e.title+'</h3><p>'+e.description+'</p><a href="../#read/'+e.chapter+'">Chapter '+ch+' ↗</a></div>'
+ }).join('')
+}
+function coord(){
+let lon=+$('longitude').value,lat=+$('latitude').value
+cellInfo(Math.min(11,Math.floor((lon+180)/30)),Math.min(5,Math.floor((90-lat)/30)));set('east',fmt(lon,0));set('north',fmt(lat,1))
+$('cross').setAttribute('transform','translate('+(360+lon*2)+' '+(180-lat*2)+')')
+}
+for(let k of ['longitude','latitude'])$(k).oninput=coord
+let map=$('atlas')
+function locate(e){let b=map.getBoundingClientRect();$('longitude').value=360*(e.clientX-b.left)/b.width-180;$('latitude').value=90-180*(e.clientY-b.top)/b.height;coord()}
+map.onpointerdown=e=>{map.setPointerCapture(e.pointerId);locate(e)}
+map.onpointermove=e=>{if(map.hasPointerCapture(e.pointerId))locate(e)}
+coord()
+Object.assign(entries,{"mote":{"id":"mote","category":"Characters","title":"Mote","subtitle":"Speaking familiar","icon":"♧","description":"A speaking, shapeshifting companion who travels by choice. His animal form changes with the turning years, not at will. In the present year he is a rat. Witty and fond of provisions, he nevertheless volunteers for dangerous tasks.","chapter":"arc1-ch1","image":"mote.jpg"},"rat":{"id":"rat","category":"Powers & Forms","title":"Rat Form","subtitle":"Mote’s configuration","icon":"♧","description":"Mote’s current animal form is small enough to navigate the rubble and locate an anchor for the rescue. His elemental affinity has not been revealed.","chapter":"arc1-ch1","image":"mote.jpg"}})
