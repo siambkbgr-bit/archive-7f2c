@@ -1,0 +1,72 @@
+{
+  "coverage": "Arc I · Chapter 5",
+  "image": "art/journey-map-ch5.webp",
+  "pins": [
+    {
+      "id": "leth-valley",
+      "label": "The Leth Valley",
+      "x": 10.1,
+      "y": 75
+    },
+    {
+      "id": "bellwick",
+      "label": "Bellwick",
+      "x": 13.3,
+      "y": 38.5
+    },
+    {
+      "id": "gate",
+      "label": "Founders’ Gate",
+      "x": 17.1,
+      "y": 27.5
+    },
+    {
+      "id": "quarry",
+      "label": "The Abandoned Quarry",
+      "x": 34.8,
+      "y": 42.1
+    },
+    {
+      "id": "eighth-milestone",
+      "label": "The Eighth Milestone",
+      "x": 40.7,
+      "y": 47.1
+    },
+    {
+      "id": "eastern-watchpost",
+      "label": "Eastern Watchpost",
+      "x": 47.5,
+      "y": 35
+    },
+    {
+      "id": "ashford",
+      "label": "Ashford",
+      "x": 57.2,
+      "y": 43.7
+    },
+    {
+      "id": "eastern-marsh",
+      "label": "Eastern Marsh",
+      "x": 84.4,
+      "y": 50.9
+    },
+    {
+      "id": "fen-household",
+      "label": "The Fen Household",
+      "x": 66.9,
+      "y": 65.1
+    },
+    {
+      "id": "old-causeway",
+      "label": "The Old Causeway",
+      "x": 82.9,
+      "y": 67.9
+    },
+    {
+      "id": "seven-hearths",
+      "label": "Seven Hearths (next destination)",
+      "x": 69.8,
+      "y": 81.9
+    }
+  ]
+}
