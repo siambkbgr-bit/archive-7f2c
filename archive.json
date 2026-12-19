@@ -710,7 +710,7 @@
       "title": "Harrowmere",
       "subtitle": "Southern grain market",
       "icon": "◇",
-      "description": "A market settlement to the south, mentioned as the destination of the grain caravan due to depart Seven Hearths tomorrow morning. The trio plans to follow this lead; they have not yet visited Harrowmere.",
+      "description": "A market settlement to the south, the destination of the grain caravan that departed Seven Hearths. Talven has proposed meeting the Warriors at its House of Measures. The trio has not yet visited Harrowmere.",
       "chapter": "arc1-ch6",
       "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/harrowmere.jpg"
     },
@@ -731,7 +731,8 @@
       "subtitle": "Caravan organizer",
       "icon": "♧",
       "description": "An experienced organizer of caravans along the southern road for seventeen years. She coordinates departures, shared supplies and safety arrangements, insisting that travelers accept responsibility for one another.",
-      "chapter": "arc1-ch7"
+      "chapter": "arc1-ch7",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/mereth.jpg"
     },
     {
       "id": "lessa",
@@ -740,7 +741,8 @@
       "subtitle": "Traveling cloth merchant",
       "icon": "♧",
       "description": "A cloth merchant who knows regional differences in measures and trade. She lent Sorel her stitched measuring ribbon and told the Warriors that the gray traveler had asked about the old measuring stones.",
-      "chapter": "arc1-ch7"
+      "chapter": "arc1-ch7",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/lessa.jpg"
     },
     {
       "id": "talven",
@@ -749,7 +751,8 @@
       "subtitle": "The gray traveler",
       "icon": "♙",
       "description": "The name given by the traveler in a dusty gray coat carrying a narrow wooden case. He offers to meet the Warriors at the House of Measures in Harrowmere and warns them about the road's bend. His intentions and the contents of his case remain unknown.",
-      "chapter": "arc1-ch7"
+      "chapter": "arc1-ch7",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/talven.jpg"
     },
     {
       "id": "southern-grain-caravan",
