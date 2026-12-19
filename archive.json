@@ -758,7 +758,8 @@
       "subtitle": "Cooperative traveling company",
       "icon": "◇",
       "description": "A company of eleven wagons leaving Seven Hearths at dawn. Merchants share tools, supplies, animal feed and spare timber to reduce the hazards of traveling alone. Foot travelers pay two copper pieces; wagons pay according to their loads.",
-      "chapter": "arc1-ch7"
+      "chapter": "arc1-ch7",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/southern-grain-caravan.jpg"
     },
     {
       "id": "old-measuring-stones",
@@ -767,7 +768,8 @@
       "subtitle": "Royal survey markers",
       "icon": "◇",
       "description": "Three standing stones beside the road south of Seven Hearths, formerly used by royal surveyors. The spacing of the stones follows the proportions of the markings on the clay fragment. Linen strips mark the first two stones, and a wooden peg stands beside the third.",
-      "chapter": "arc1-ch7"
+      "chapter": "arc1-ch7",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/old-measuring-stones.jpg"
     },
     {
       "id": "house-of-measures",
@@ -776,7 +778,8 @@
       "subtitle": "Named meeting place in Harrowmere",
       "icon": "◇",
       "description": "Talven asks Aevren and Sorel to meet him at this establishment in Harrowmere. The Warriors have not yet visited it, and its appearance and function remain unknown.",
-      "chapter": "arc1-ch7"
+      "chapter": "arc1-ch7",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/house-of-measures.jpg"
     }
   ],
   "gallery": [
@@ -826,7 +829,8 @@
       "id": "ch7-gallery",
       "title": "The Man Beside the Measuring Stones",
       "description": "Aevren and Sorel encounter Talven beside the old measuring stones on the southern road. He carries his narrow wooden case.",
-      "chapter": "arc1-ch7"
+      "chapter": "arc1-ch7",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/chapter-07.jpg"
     }
   ]
 }

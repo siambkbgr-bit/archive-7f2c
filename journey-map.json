@@ -1,6 +1,6 @@
 {
-  "coverage": "Arc I · Chapter 6",
-  "image": "art/journey-map-ch6.webp",
+  "coverage": "Arc I · Chapter 7",
+  "image": "art/journey-map-ch7.webp",
   "pins": [
     {
       "id": "leth-valley",
@@ -64,15 +64,21 @@
     },
     {
       "id": "seven-hearths",
-      "label": "Seven Hearths (current position)",
-      "x": 67.9,
-      "y": 83.1
+      "label": "Seven Hearths",
+      "x": 68.1,
+      "y": 83.4
+    },
+    {
+      "id": "old-measuring-stones",
+      "label": "Old Measuring Stones (current position)",
+      "x": 69.6,
+      "y": 92.7
     },
     {
       "id": "harrowmere",
       "label": "Toward Harrowmere (not yet visited)",
-      "x": 70.1,
-      "y": 91.9
+      "x": 62.8,
+      "y": 96.1
     }
   ]
 }
