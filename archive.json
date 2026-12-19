@@ -142,16 +142,6 @@
       "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/keeper.jpg"
     },
     {
-      "id": "merchant",
-      "category": "Characters",
-      "title": "The Unknown Merchant",
-      "subtitle": "Unidentified traveler",
-      "icon": "?",
-      "description": "A tall, gloved traveler in dark clothing who paid with unfamiliar silver and departed east before the festival. His identity and intentions remain unknown.",
-      "chapter": "arc1-ch1",
-      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/merchant.jpg"
-    },
-    {
       "id": "bellwick",
       "category": "Locations",
       "title": "Bellwick",
@@ -284,12 +274,12 @@
     {
       "id": "mystery-merchant",
       "category": "Mysteries",
-      "title": "The Eastbound Merchant",
+      "title": "The Visitor to the Hidden Chamber",
       "subtitle": "Unresolved",
       "icon": "?",
-      "description": "Who visited the chamber, what occupied the pedestal, and is the merchant connected?",
+      "description": "Who visited the hidden chamber, what occupied its pedestal, and how are the eastbound traveler and Talven connected to it? The Warriors have met Talven, but the stitched warning and the connection between earlier sightings remain unresolved.",
       "chapter": "arc1-ch1",
-      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/merchant.jpg"
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/chamber.jpg"
     },
     {
       "id": "mystery-keeper",
@@ -470,7 +460,7 @@
       "id": "gray-traveler",
       "category": "Characters",
       "title": "Ilyra Fen",
-      "subtitle": "Unidentified woman",
+      "subtitle": "Corin’s sister · Marsh resident",
       "icon": "?",
       "description": "A woman with a walking stick and a scar across her right eyebrow who asked Tavia about a man carrying a case. In Ashford she identifies herself as Ilyra Fen, sister of the marsh guide Corin, and seeks the merchant because her brother returned unusually early from a commission.",
       "chapter": "arc1-ch3",
@@ -748,9 +738,9 @@
       "id": "talven",
       "category": "Characters",
       "title": "Talven",
-      "subtitle": "The gray traveler",
+      "subtitle": "Gray traveler · Pursuit began in Bellwick",
       "icon": "♙",
-      "description": "The name given by the traveler in a dusty gray coat carrying a narrow wooden case. He offers to meet the Warriors at the House of Measures in Harrowmere and warns them about the road's bend. His intentions and the contents of his case remain unknown.",
+      "description": "The traveler in a dusty gray coat carrying a narrow wooden case, who finally gives the Warriors his name at the measuring stones. Their pursuit began in Bellwick with reports of a tall, gloved merchant in dark clothing who paid with unfamiliar silver and departed east before the festival. Talven hired Corin to guide him to the old causeway, visited Seven Hearths and asked about the old measuring stones. He proposes meeting at the House of Measures in Harrowmere and warns the Warriors about a bend in the old paving. Whether every earlier sighting concerns the same man, his intentions, and the contents of his case remain uncertain.",
       "chapter": "arc1-ch7",
       "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/talven.jpg"
     },

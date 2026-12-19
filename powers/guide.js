@@ -48,13 +48,27 @@ control.onkeydown=e=>{
  r.value=(times[e.key]+1440)%1440
  update()
 }
+// Mote: one continuous 60-year cycle, not five separately closed rings.
+const moteRadii=Array.from({length:5},(_,k)=>44-k*8.25)
+const motePoint=n=>point(n%12,12,moteRadii[Math.floor(n/12)])
+const xy=p=>p.map(v=>v.toFixed(4)).join(' ')
+let ringEdges='',ringLinks=''
+for(let n=0;n<59;n++){
+ const from=motePoint(n),to=motePoint(n+1),r=moteRadii[Math.floor(n/12)]
+ if(n%12===11){
+  const d='M'+xy(from)+' L'+xy(to)
+  ringLinks+='<path class="ring-bridge-halo" d="'+d+'"/><path class="ring-bridge" data-from="'+(n+1)+'" data-to="'+(n+2)+'" d="'+d+'"/>'
+ }else ringEdges+='<path class="ring-edge" data-from="'+(n+1)+'" data-to="'+(n+2)+'" d="M'+xy(from)+' A'+r+' '+r+' 0 0 1 '+xy(to)+'"/>'
+}
+const resetPath='M'+xy(motePoint(59))+' Q34 20 '+xy(motePoint(0))
+$('rings').innerHTML='<svg class="ring-edges" viewBox="0 0 100 100" aria-hidden="true"><g>'+ringEdges+'</g><path class="ring-return" data-from="60" data-to="1" d="'+resetPath+'"/><g>'+ringLinks+'</g></svg>'
 for(let k=0;k<5;k++){
- let circle=document.createElement('div'),radius=44-k*8.25
+ let circle=document.createElement('div'),radius=moteRadii[k]
  circle.className='orbit';circle.style.inset=(50-radius)+'%';circle.style.setProperty('--dot',(k===4?14:Math.min(12,200/radius))+'%')
- for(let j=0;j<12;j++)if(k||j)circle.innerHTML+='<i aria-hidden="true" style="'+place(j,12,50)+'"></i>'
+ for(let j=0;j<12;j++)if(k||j)circle.innerHTML+='<i aria-hidden="true" data-year="'+(12*k+j+1)+'" style="'+place(j,12,50)+'"></i>'
  $('rings').append(circle)
 }
-$('rings').insertAdjacentHTML('beforeend','<button class="gem" aria-label="Year 1 · Rat Form" onclick="entry(&quot;rat&quot;)"><img src="mote.jpg" alt=""></button><div class="year">Year 1</div>')
+$('rings').insertAdjacentHTML('beforeend','<button class="gem" data-year="1" aria-label="Year 1 · Rat Form" onclick="entry(&quot;rat&quot;)"><img src="mote.jpg" alt=""></button><div class="year">Year 1</div>')
 let w=$('dialMount').querySelector('.wheel')
 function turn(e){
 let b=w.getBoundingClientRect(),x=e.clientX-b.x-b.width/2,y=e.clientY-b.y-b.height/2
