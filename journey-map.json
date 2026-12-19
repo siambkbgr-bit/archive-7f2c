@@ -1,6 +1,6 @@
 {
-  "coverage": "Arc I · Chapter 5",
-  "image": "art/journey-map-ch5.webp",
+  "coverage": "Arc I · Chapter 6",
+  "image": "art/journey-map-ch6.webp",
   "pins": [
     {
       "id": "leth-valley",
@@ -64,9 +64,15 @@
     },
     {
       "id": "seven-hearths",
-      "label": "Seven Hearths (next destination)",
-      "x": 69.8,
-      "y": 81.9
+      "label": "Seven Hearths (current position)",
+      "x": 67.9,
+      "y": 83.1
+    },
+    {
+      "id": "harrowmere",
+      "label": "Toward Harrowmere (not yet visited)",
+      "x": 70.1,
+      "y": 91.9
     }
   ]
 }

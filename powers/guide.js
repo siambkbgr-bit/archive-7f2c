@@ -1,8 +1,19 @@
 const entries={"timearmor":{"id":"timearmor","category":"Powers & Forms","title":"Noon Armor","subtitle":"Aevren’s configuration","icon":"☀","description":"Aevren's armor responds continuously to the domain of time. Local noon brings maximum protection and midnight the lightest, fastest configuration.","chapter":"arc1-ch1","image":"timearmor.jpg"},"spacearmor":{"id":"spacearmor","category":"Powers & Forms","title":"Altitude Armor","subtitle":"Sorel’s configuration","icon":"△","description":"Sorel's armor responds to the domain of space, changing continuously with elevation: higher elevations bring lighter armor, lower elevations heavier protection.","chapter":"arc1-ch1","image":"spacearmor.jpg"},"aevren-battleaxe":{"id":"aevren-battleaxe","category":"Powers & Forms","title":"Aries","subtitle":"Time Warrior · Monthly battleaxe","icon":"⚔","description":"Aevren's crescent-edged battleaxe, named after the constellation governing its form. Its deep-blue blade shimmers with starlight, with golden lines tracing Aries. Each month brings a different constellation-named weapon.","chapter":"arc1-ch3","image":"aevren-battleaxe.webp"},"aevren-light":{"id":"aevren-light","category":"Powers & Forms","title":"Light Affinity","subtitle":"Time Warrior element","icon":"☀","description":"Aevren's affinity on the first day of the week is Light. His element changes with the day of the week. In Chapter 3 he releases a glare from his axe to interrupt an archer's aim.","chapter":"arc1-ch3","image":"aevren-light.jpg"},"sorel-spear":{"id":"sorel-spear","category":"Powers & Forms","title":"Spear Configuration","subtitle":"Space Warrior weapon","icon":"⚔","description":"Sorel's long, leaf-bladed spear is the weapon of his present longitudinal sector. His weapon changes when he enters another sector. He uses its reach and shaft to control the roadside fight.","chapter":"arc1-ch3","image":"sorel-spear.jpg"},"sorel-water":{"id":"sorel-water","category":"Powers & Forms","title":"Water Affinity","subtitle":"Space Warrior element","icon":"≈","description":"Sorel's present latitude band grants Water affinity. His element changes between latitude bands. In Chapter 3 he draws water from a nearby stream and sweeps it toward an attacker.","chapter":"arc1-ch3","image":"sorel-water.jpg"}}
+const armorPhases = [["Midnight",0,"The lightest, fastest configuration; protection is at its minimum."],["Early",180,"In the hours before dawn, the armor begins to thicken."],["Dawn",360,"Defense and speed are balanced as the sun rises."],["Morning",540,"Broader plates provide strong protection as noon approaches."],["Noon",720,"The heaviest and most protective configuration; speed is at its minimum."],["Afternoon",900,"The armor begins to lighten after noon, while protection remains strong."],["Dusk",1080,"Defense and speed are balanced again as the sun sets."],["Evening",1260,"The plates grow thinner as midnight approaches."]].map(([name,minute,description])=>{
+ const id='armor-'+name.toLowerCase(), time=String(minute/60).padStart(2,'0')+':00'
+ const d=Math.round(5000*(1+Math.cos(Math.PI*(minute-720)/720)))
+ entries[id]={id,category:'Powers & Forms',title:name+' Armor · '+time,phase:true,chapter:'arc1-ch1',image:name==='Noon'?'timearmor.jpg':id+'.webp',description:description+' At '+time+' local solar time: defense '+(d/100).toFixed(2)+'%, speed '+((10000-d)/100).toFixed(2)+'%. The change is continuous; these are illustrative points on the daily cycle.'}
+ return {name,minute,id,time}
+})
+function chooseArmorPhase(minute,id){r.value=minute;update();entry(id)}
+function armorSlot(phase,n,total){
+ const {id,name,minute,time}=phase
+ return '<button class="gem armor-gem" style="'+place(n,total)+'" data-minute="'+minute+'" onclick="chooseArmorPhase('+minute+',&quot;'+id+'&quot;)" aria-label="'+name+' Armor · '+time+'" title="'+name+' · '+time+'"><img src="'+entries[id].image+'" alt=""><span class="phase-label">'+name+'</span></button>'
+}
 function entry(id){
 const e=entries[id],ch=e.chapter.split('ch')[1]
 set('chapter','Encyclopedia · '+e.category);$('art').src=e.image;$('art').alt=e.title
-set('scene',e.title);set('story',e.description);set('read','First appearance · Chapter '+ch+' ↗');$('read').href='../#read/'+e.chapter;$('detail').showModal()
+set('scene',e.title);set('story',e.description);set('read',(e.phase?'Armor cycle · Chapter ':'First appearance · Chapter ')+ch+' ↗');$('read').href='../#read/'+e.chapter;$('detail').showModal()
 }
 function point(n,total,radius=39){let a=n/total*Math.PI*2;return [50+radius*Math.sin(a),50-radius*Math.cos(a)]}
 function place(n,total,radius){let [x,y]=point(n,total,radius);return 'left:'+x+'%;top:'+y+'%'}
@@ -13,7 +24,8 @@ function wheel(type,title,count,id,caption){
 const clock=count===24
 let dots=''
 for(let n=0;n<count;n++){
-if(!n)dots+=slot(id,n,count,clock?'Noon'+' · Armor entry':entries[id].title)
+if(clock&&n%3===0)dots+=armorSlot(armorPhases.find(p=>p.minute===(720+n*60)%1440),n,count)
+else if(!clock&&!n)dots+=slot(id,n,count,entries[id].title)
 else dots+='<i class="'+(clock?'tick':'empty')+'" style="'+place(n,count)+'" aria-hidden=true></i>'
 }
 return '<div class="cycle"><small>'+type+'</small><h3>'+title+'</h3><div class="wheel">'+
@@ -86,3 +98,4 @@ map.onpointerdown=e=>{map.setPointerCapture(e.pointerId);locate(e)}
 map.onpointermove=e=>{if(map.hasPointerCapture(e.pointerId))locate(e)}
 coord()
 Object.assign(entries,{"mote":{"id":"mote","category":"Characters","title":"Mote","subtitle":"Speaking familiar","icon":"♧","description":"A speaking, shapeshifting companion who travels by choice. His animal form changes with the turning years, not at will. In the present year he is a rat. Witty and fond of provisions, he nevertheless volunteers for dangerous tasks.","chapter":"arc1-ch1","image":"mote.jpg"},"rat":{"id":"rat","category":"Powers & Forms","title":"Rat Form","subtitle":"Mote’s configuration","icon":"♧","description":"Mote’s current animal form is small enough to navigate the rubble and locate an anchor for the rescue. His elemental affinity has not been revealed.","chapter":"arc1-ch1","image":"mote.jpg"}})
+
