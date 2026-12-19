@@ -60,7 +60,7 @@ for(let n=0;n<59;n++){
   ringLinks+='<path class="ring-bridge-halo" d="'+d+'"/><path class="ring-bridge" data-from="'+(n+1)+'" data-to="'+(n+2)+'" d="'+d+'"/>'
  }else ringEdges+='<path class="ring-edge" data-from="'+(n+1)+'" data-to="'+(n+2)+'" d="M'+xy(from)+' A'+r+' '+r+' 0 0 1 '+xy(to)+'"/>'
 }
-const resetPath='M'+xy(motePoint(59))+' Q34 20 '+xy(motePoint(0))
+const resetPath='M'+xy(motePoint(59))+' Q46.8 39 46.4 36.6 L40.2 13.4 Q39.4 10.4 '+xy(motePoint(0))
 $('rings').innerHTML='<svg class="ring-edges" viewBox="0 0 100 100" aria-hidden="true"><g>'+ringEdges+'</g><path class="ring-return" data-from="60" data-to="1" d="'+resetPath+'"/><g>'+ringLinks+'</g></svg>'
 for(let k=0;k<5;k++){
  let circle=document.createElement('div'),radius=moteRadii[k]
