@@ -1,6 +1,6 @@
 {
-  "coverage": "Arc I · Chapter 7",
-  "image": "art/journey-map-ch7.webp",
+  "coverage": "Arc I · Chapter 8",
+  "image": "art/journey-map-ch8.webp",
   "pins": [
     {
       "id": "leth-valley",
@@ -70,7 +70,7 @@
     },
     {
       "id": "old-measuring-stones",
-      "label": "Old Measuring Stones (current position)",
+      "label": "Old Measuring Stones",
       "x": 69.6,
       "y": 92.7
     },
@@ -79,6 +79,18 @@
       "label": "Toward Harrowmere (not yet visited)",
       "x": 62.8,
       "y": 96.1
+    },
+    {
+      "id": "shifting-road",
+      "label": "The Shifting Road",
+      "x": 81,
+      "y": 94.7
+    },
+    {
+      "id": "southern-grain-country",
+      "label": "Southern Grain Country (current position)",
+      "x": 71.6,
+      "y": 97.1
     }
   ]
 }

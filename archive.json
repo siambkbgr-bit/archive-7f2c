@@ -790,7 +790,8 @@
       "subtitle": "Young wagon driver",
       "icon": "♙",
       "description": "With his father ill at Seven Hearths, Renn takes charge of the family wagon. Edrin helps him through a difficult crossing. By noon, Renn checks his own harness without prompting.",
-      "chapter": "arc1-ch8"
+      "chapter": "arc1-ch8",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/renn.jpg"
     },
     {
       "id": "shifting-road",
@@ -799,7 +800,8 @@
       "subtitle": "South of the Old Measuring Stones",
       "icon": "◇",
       "description": "Sorel’s three markers show that the paving moves by less than a wagon’s width while the caravan takes the old track. The buried paving stays in place. The cause of the movement and its effect on a traveler remain unknown.",
-      "chapter": "arc1-ch8"
+      "chapter": "arc1-ch8",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/shifting-road.jpg"
     },
     {
       "id": "southern-grain-country",
@@ -808,7 +810,8 @@
       "subtitle": "Farmland on the way to Harrowmere",
       "icon": "◇",
       "description": "Households share oxen, plows and labor across long strips of farmland divided by paths and hedges. The caravan stops here at noon after two wagons leave for the western farms.",
-      "chapter": "arc1-ch8"
+      "chapter": "arc1-ch8",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/southern-grain-country.jpg"
     }
   ],
   "gallery": [
@@ -865,7 +868,8 @@
       "id": "ch8-gallery",
       "title": "The Weight of a Wagon",
       "description": "Aevren braces the tilted grain wagon while Sorel exposes the flooded drainage channel and the merchants cooperate in recovering it.",
-      "chapter": "arc1-ch8"
+      "chapter": "arc1-ch8",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/chapter-08.jpg"
     }
   ]
 }
