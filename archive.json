@@ -790,7 +790,7 @@
       "icon": "◇",
       "description": "In this wide-windowed stone building, buyers and sellers can compare measures against the town’s standards. Some bronze weights bear the lettering of the old elven crown. Ivara keeps the standards here, and the examination room is where the Warriors and Talven compare surveys.",
       "chapter": "arc1-ch7",
-      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/house-of-measures.jpg"
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/house-of-measures-ch9.jpg"
     },
     {
       "id": "renn",
@@ -829,7 +829,8 @@
       "subtitle": "Keeper of Harrowmere’s standards",
       "icon": "♧",
       "description": "Ivara repairs balances and keeps Harrowmere’s measures. She turns the investigation in a new direction by asking why the drawing is sideways. When Talven and the Warriors agree to exchange observations, she hands them a blank sheet to put their terms in writing.",
-      "chapter": "arc1-ch9"
+      "chapter": "arc1-ch9",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/ivara.jpg"
     }
   ],
   "gallery": [
@@ -893,7 +894,8 @@
       "id": "ch9-gallery",
       "title": "The Roads of Different Ages",
       "description": "In the afternoon light at the House of Measures, Aevren, Sorel, Talven and Ivara compare overlapping surveys of the same stretch of road.",
-      "chapter": "arc1-ch9"
+      "chapter": "arc1-ch9",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/chapter-09.jpg"
     }
   ]
 }
