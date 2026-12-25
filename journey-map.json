@@ -1,6 +1,6 @@
 {
   "coverage": "Arc I · Chapter 13",
-  "image": "art/journey-map-ch13.svg",
+  "image": "art/journey-map-ch13b.svg",
   "pins": [
     {
       "id": "leth-valley",
@@ -83,14 +83,14 @@
     {
       "id": "shifting-road",
       "label": "The Shifting Road (current position)",
-      "x": 79.1,
-      "y": 80.152
+      "x": 93.4,
+      "y": 81.67
     },
     {
       "id": "southern-grain-country",
       "label": "Southern Grain Country",
-      "x": 75,
-      "y": 85.304
+      "x": 89.85,
+      "y": 84.1
     },
     {
       "id": "house-of-measures",
