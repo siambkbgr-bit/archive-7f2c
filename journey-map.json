@@ -1,102 +1,102 @@
 {
-  "coverage": "Arc I · Chapter 12",
-  "image": "art/journey-map-ch12.svg",
+  "coverage": "Arc I · Chapter 13",
+  "image": "art/journey-map-ch13.svg",
   "pins": [
     {
       "id": "leth-valley",
       "label": "The Leth Valley",
       "x": 10.1,
-      "y": 75
+      "y": 64.865
     },
     {
       "id": "bellwick",
       "label": "Bellwick",
       "x": 13.3,
-      "y": 38.5
+      "y": 33.297
     },
     {
       "id": "gate",
       "label": "Founders’ Gate",
       "x": 17.1,
-      "y": 27.5
+      "y": 23.784
     },
     {
       "id": "quarry",
       "label": "The Abandoned Quarry",
       "x": 34.8,
-      "y": 42.1
+      "y": 36.411
     },
     {
       "id": "eighth-milestone",
       "label": "The Eighth Milestone",
       "x": 40.7,
-      "y": 47.1
+      "y": 40.735
     },
     {
       "id": "eastern-watchpost",
       "label": "Eastern Watchpost",
       "x": 47.5,
-      "y": 35
+      "y": 30.27
     },
     {
       "id": "ashford",
       "label": "Ashford",
       "x": 57.2,
-      "y": 43.7
+      "y": 37.795
     },
     {
       "id": "eastern-marsh",
       "label": "Eastern Marsh",
       "x": 84.4,
-      "y": 50.9
+      "y": 44.022
     },
     {
       "id": "fen-household",
       "label": "The Fen Household",
       "x": 66.9,
-      "y": 65.1
+      "y": 56.303
     },
     {
       "id": "old-causeway",
       "label": "The Old Causeway",
       "x": 82.9,
-      "y": 67.9
+      "y": 58.724
     },
     {
       "id": "seven-hearths",
       "label": "Seven Hearths",
       "x": 68.1,
-      "y": 83.4
+      "y": 72.13
     },
     {
       "id": "old-measuring-stones",
       "label": "Old Measuring Stones",
       "x": 69.6,
-      "y": 92.7
+      "y": 80.173
     },
     {
       "id": "harrowmere",
-      "label": "Harrowmere (current position)",
+      "label": "Harrowmere",
       "x": 62.8,
-      "y": 96.1
+      "y": 83.114
     },
     {
       "id": "shifting-road",
-      "label": "The Shifting Road",
-      "x": 81,
-      "y": 94.7
+      "label": "The Shifting Road (current position)",
+      "x": 79.1,
+      "y": 80.152
     },
     {
       "id": "southern-grain-country",
       "label": "Southern Grain Country",
-      "x": 71.6,
-      "y": 97.1
+      "x": 75,
+      "y": 85.304
     },
     {
       "id": "house-of-measures",
       "label": "House of Measures · Harrowmere",
-      "x": 61.3,
-      "y": 98.4
+      "x": 49.4,
+      "y": 85.135
     }
   ]
 }
