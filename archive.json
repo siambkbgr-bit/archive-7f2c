@@ -470,7 +470,8 @@
       "subtitle": "History",
       "icon": "♜",
       "description": "A former kingdom whose surviving roads, stonework and calendar inscriptions have been reused by human settlements. Aevren kept its royal calendar; Sorel served as a royal cartographer. Details of its fall remain unrevealed.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/ruin-leth.jpg"
     },
     {
       "id": "domain-artifacts",
@@ -479,7 +480,8 @@
       "subtitle": "The travelers' quest",
       "icon": "✧",
       "description": "Objects lost amid the ruin of the old kingdom, capable of interfering with the laws of the Domains. Aevren and Sorel seek to recover them before they can be misused.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/ruin-leth.jpg"
     },
     {
       "id": "leth-currency",
@@ -488,7 +490,8 @@
       "subtitle": "Trade",
       "icon": "◉",
       "description": "Ordinary local copper coins bear a barley sheaf. Silver is accepted farther afield by weight; regional stamps matter in everyday commerce.",
-      "chapter": "arc1-ch1"
+      "chapter": "arc1-ch1",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/coin-leth.jpg"
     },
     {
       "id": "bren",
@@ -497,7 +500,8 @@
       "subtitle": "Eastern Milekeeper",
       "icon": "✋",
       "description": "Nessa's brother, who maintains the eastern watchpost and its dispatch records.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/watch-leth.jpg"
     },
     {
       "id": "tavia",
@@ -516,7 +520,8 @@
       "subtitle": "Milekeeper station",
       "icon": "⌂",
       "description": "A station overlooking the eastern basin, with a dispatch ledger, shelter, road notices and a lantern marking the junction.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/watch-leth.jpg"
     },
     {
       "id": "ashford",
@@ -545,7 +550,8 @@
       "subtitle": "Road safety customs",
       "icon": "⚑",
       "description": "A yellow flag marks an unsafe road. At the eastern junction, three bell notes signal the return of the missing courier.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/watch-leth.jpg"
     },
     {
       "id": "aevren-battleaxe",
@@ -594,7 +600,8 @@
       "subtitle": "Former toll station emblem",
       "icon": "◇",
       "description": "An iron badge depicting a bridge with a broken arch, formerly associated with a toll station on the northern forest road. A roadside robber wore it; Varek wears the same emblem at Seven Hearths. Whether they answer to the same authority is unconfirmed.",
-      "chapter": "arc1-ch3"
+      "chapter": "arc1-ch3",
+      "image": "https://siambkbgr-bit.github.io/archive-7f2c/art/encyclopedia/badge-leth.jpg"
     },
     {
       "id": "mara-venn",
