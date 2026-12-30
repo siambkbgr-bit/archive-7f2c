@@ -149,6 +149,6 @@ $('ticks').innerHTML=(s?['Lowland','Hillside','Ridge']:['Midnight','Noon','Midni
 $(s?'presets':'timeButtons').innerHTML=(s?[[5,'Valley floor'],[40,'Slope'],[95,'High ridge']]:[[0,'Midnight'],[720,'Noon'],[990,'Roadside · 16:30']]).map(([v,t])=>'<button value="'+v+'" onclick="r.value=this.value;update()">'+t+'</button>').join('')
 $('course').setAttribute('d',Array.from({length:101},(_,i)=>(i?'L':'M')+position(i/100)).join(''))
 hills();update()}
-</script><script src="guide.js"></script><script>
+</script><script src="guide.js?v=arc1-ch10-fire"></script><script>
 $('A').onclick=()=>select(false);$('S').onclick=()=>select(true);r.oninput=update;select(false)
 </script></html>
